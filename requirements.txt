@@ -1,0 +1,2 @@
+# No third-party Python packages are required by Vought Open Source.
+# Optional Ollama runtime is installed separately: https://ollama.com/download

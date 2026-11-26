@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#efeee8"/>
+  <path d="M0 0h1200v14H0z" fill="#e35b3f"/>
+  <rect x="70" y="68" width="52" height="52" rx="8" fill="#202822"/>
+  <path d="M83 80h8v25h21v8H83z" fill="#efeee8"/><path d="M83 80h8v8h-8z" fill="#e35b3f"/>
+  <text x="140" y="102" fill="#202822" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="1">VOUGHT</text>
+  <text x="70" y="235" fill="#ba402a" font-family="monospace" font-size="17" letter-spacing="3">A LEARNING WORKSPACE FOR YOUTUBE</text>
+  <text x="70" y="326" fill="#171c19" font-family="Arial,sans-serif" font-size="64" font-weight="700">Your saved videos</text>
+  <text x="70" y="405" fill="#ba402a" font-family="Arial,sans-serif" font-size="64" font-weight="700">deserve a curriculum.</text>
+  <text x="72" y="475" fill="#515951" font-family="Arial,sans-serif" font-size="22">Courses · transcripts · notes · study kits · progress</text>
+  <rect x="740" y="170" width="380" height="310" rx="9" fill="#202822"/>
+  <rect x="758" y="190" width="103" height="270" rx="3" fill="#2c3830"/>
+  <rect x="773" y="207" width="72" height="7" fill="#a7c6b8"/><rect x="773" y="235" width="72" height="15" rx="2" fill="#45554a"/><rect x="773" y="260" width="72" height="6" fill="#849084"/><rect x="773" y="278" width="72" height="6" fill="#849084"/><rect x="773" y="296" width="72" height="6" fill="#849084"/>
+  <rect x="879" y="190" width="223" height="36" fill="#efeee8"/><rect x="879" y="240" width="223" height="120" fill="#303b33"/><path d="m895 330 48-49 42 38 35-52 64 63" fill="none" stroke="#a7c6b8" stroke-width="3"/><circle cx="1017" cy="267" r="9" fill="#e35b3f"/>
+  <rect x="879" y="374" width="223" height="7" fill="#667266"/><rect x="879" y="394" width="166" height="7" fill="#667266"/><rect x="879" y="414" width="198" height="7" fill="#667266"/><rect x="879" y="438" width="83" height="12" fill="#e35b3f"/>
+</svg>

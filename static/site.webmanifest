@@ -1,0 +1,9 @@
+{
+  "name": "Vought Open Source",
+  "short_name": "Vought",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#efeee8",
+  "theme_color": "#202822",
+  "icons": [{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"},{"src":"/favicon-64.png","sizes":"64x64","type":"image/png"}]
+}

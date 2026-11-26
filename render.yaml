@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: vought-public-demo
+    runtime: python
+    plan: free
+    buildCommand: "python --version"
+    startCommand: "python -u server.py"
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
