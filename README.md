@@ -1,5 +1,9 @@
 # Vought Open Source
 
+## Public demo
+
+Try the hosted [Vought Public Demo](https://vought-public-demo.onrender.com/). It is a shared, unauthenticated workspace: anyone with the link can view and edit its course data. Do not enter private information. Render's free filesystem is temporary, so demo data can be reset.
+
 **A local-first learning workspace.** Turn videos and playlists you choose into courses, keep transcripts and notes beside each lesson, generate study kits with Ollama, ask questions with a private local tutor, and practise with flashcards.
 
 Vought runs on your computer using Python and SQLite. Ollama is optional; no hosted AI API or cloud account is required.

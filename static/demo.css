@@ -1,0 +1,23 @@
+.public-demo-warning {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  align-items: center;
+  padding: 11px 24px;
+  border-bottom: 1px solid #e7b58b;
+  background: #fff1e4;
+  color: #493524;
+  font: 11px/1.5 var(--font-ui, Arial, sans-serif);
+}
+
+.public-demo-warning strong {
+  color: #8b391e;
+  font: 700 10px/1.5 var(--font-mono, monospace);
+  letter-spacing: .08em;
+}
+
+.public-demo-warning span { flex: 1 1 340px; }
+
+@media (max-width: 760px) {
+  .public-demo-warning { padding: 10px 16px; }
+}

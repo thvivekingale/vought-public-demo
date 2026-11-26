@@ -4,15 +4,16 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#efeee8" />
-  <meta name="description" content="A local-first, open-source learning workspace for YouTube courses, notes, transcripts, revision and private Ollama-powered study tools." />
+  <meta name="description" content="Vought public demo: a shared learning workspace. Do not enter private or confidential information." />
   <meta name="robots" content="noindex,nofollow" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-64.png" type="image/png" sizes="64x64" />
   <link rel="manifest" href="/site.webmanifest" />
-  <title>Vought Open Source · Local Learning Workspace</title>
+  <title>Vought Public Demo · Shared Learning Workspace</title>
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="/site.css" />
   <link rel="stylesheet" href="/design-system.css" />
+  <link rel="stylesheet" href="/demo.css" />
 </head>
 <body>
   <a class="skip-link" href="#pageContainer">Skip to workspace</a>
@@ -23,7 +24,7 @@
         <div class="brand-copy"><strong>VOUGHT</strong><small>LEARNING WORKSPACE</small></div>
         <button class="icon-btn mobile-close" id="closeSidebar" aria-label="Close navigation">×</button>
       </div>
-      <div class="workspace-pill"><span class="status-dot"></span><span>Personal workspace</span><span class="local-tag">LOCAL</span></div>
+      <div class="workspace-pill"><span class="status-dot"></span><span>Public demo</span><span class="local-tag">SHARED</span></div>
       <div class="nav-section-label">WORKSPACE</div>
       <nav class="main-nav" aria-label="Main navigation">
         <button class="nav-item active" data-view="home"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H5V10M9 20v-6h6v6"/></svg></span><span>Overview</span></button>
@@ -34,9 +35,9 @@
       <div class="nav-section-label section-spaced">YOUR LIBRARY</div>
       <div id="sidebarCourses" class="sidebar-courses"><div class="sidebar-empty">Your courses will appear here.</div></div>
       <div class="sidebar-bottom">
-        <div class="privacy-card"><div class="privacy-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div><div><strong>Your space, your data</strong><p>Stored on this device. No account needed.</p></div></div>
+        <div class="privacy-card"><div class="privacy-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div><div><strong>Shared demo workspace</strong><p>Anyone can view or edit. Avoid private data.</p></div></div>
         <button class="nav-item settings-link" data-view="settings"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="7" cy="18" r="2"/></svg></span><span>Settings & integrations</span></button>
-        <div class="sidebar-version"><span class="version-dot"></span> Vought <span>Open Source · local</span></div>
+        <div class="sidebar-version"><span class="version-dot"></span> Vought <span>Public demo · shared</span></div>
         <nav class="sidebar-legal" aria-label="Project information"><a href="/support.html">Help & troubleshooting</a><a href="/privacy.html">Local privacy</a><a href="/license.html">MIT licence</a></nav>
       </div>
     </aside>
@@ -44,6 +45,7 @@
     <div class="mobile-scrim" id="mobileScrim"></div>
 
     <main class="main-area">
+      <aside class="public-demo-warning" role="note"><strong>PUBLIC DEMO · SHARED WORKSPACE</strong><span>Anyone with this link can view and change courses, notes, transcripts and study kits. Do not enter private or confidential information. Demo data may be reset without notice.</span></aside>
       <header class="topbar">
         <div class="topbar-left">
           <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
